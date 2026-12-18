@@ -6,7 +6,7 @@ Public **latest** demo builds for [Meta Assembled](https://github.com/martijnmic
 |---|---|
 | **Version** | `0.3.0` |
 | **Built** | 2026-12-18 (UTC) |
-| **Source** | `225a3ea` on `main` |
+| **Source** | `3af5ab6` on `main` |
 
 ## Download
 
@@ -16,8 +16,7 @@ Grab the current build from the rolling release:
 
 ### Files in this publish
 
-- [`MetaAssembled-macOS-arm64.zip`](https://github.com/martijnmichel/meta-assembled-downloads/releases/download/latest/MetaAssembled-macOS-arm64.zip)
-- [`MetaAssembled-macOS-x64.zip`](https://github.com/martijnmichel/meta-assembled-downloads/releases/download/latest/MetaAssembled-macOS-x64.zip)
+- [`MetaAssembled-macOS.zip`](https://github.com/martijnmichel/meta-assembled-downloads/releases/download/latest/MetaAssembled-macOS.zip)
 - [`MetaAssembled-windows-arm64.zip`](https://github.com/martijnmichel/meta-assembled-downloads/releases/download/latest/MetaAssembled-windows-arm64.zip)
 - [`MetaAssembled-windows-x64.zip`](https://github.com/martijnmichel/meta-assembled-downloads/releases/download/latest/MetaAssembled-windows-x64.zip)
 

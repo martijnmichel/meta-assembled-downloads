@@ -24,3 +24,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)-inspired, versi
 
 - GitHub Actions GameCI pipeline for Windows + macOS builds and publish to `meta-assembled-downloads`.
 - Windows standalone build path (`scripts/build-windows.sh`, Helion → Build menu).
+- Main menu **Quit** for desktop builds.
+
+### Changed
+
+- GameCI: Universal macOS zip + Windows multi-arch in one Editor session; Library cache; dispatch toggles (faster publishes).
+- Mac / Windows player icons: full Standalone size set (incl. 256–1024) applied at build time.
+- Turrets cost more and deal less DEF-FIRE / thinner hull (no longer a cheap wall).
+- Card faces: natural description primary; mechanical action / combat line secondary.
+- Rules guide (game + web): prose-first sections with a short Actions list under each.
