@@ -6,7 +6,7 @@ Public **latest** demo builds for [Meta Assembled](https://github.com/martijnmic
 |---|---|
 | **Version** | `0.3.0` |
 | **Built** | 2026-12-18 (UTC) |
-| **Source** | `087310b` on `main` |
+| **Source** | `225a3ea` on `main` |
 
 ## Download
 
