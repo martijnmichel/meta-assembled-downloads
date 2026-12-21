@@ -11,19 +11,19 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)-inspired, versi
 ### Added
 
 - Playable freeplay vs bots and deck builder / browser foundations for the first MVP.
-- macOS standalone build path (`scripts/build-macos.sh`, Helion → Build menu).
+- macOS standalone build path (`scripts/build-macos.sh`, Meta Assembled → Build menu).
 - Auto-semver via root `VERSION` + sync/bump scripts.
 
 ### Changed
 
-- Product name: **Meta Assembled** (code namespaces may still say Helion).
+- Product name: **Meta Assembled**. Code namespaces use `MetaAssembled`.
 
 ## [Unreleased]
 
 ### Added
 
 - GitHub Actions GameCI pipeline for Windows + macOS builds and publish to `meta-assembled-downloads`.
-- Windows standalone build path (`scripts/build-windows.sh`, Helion → Build menu).
+- Windows standalone build path (`scripts/build-windows.sh`, Meta Assembled → Build menu).
 - Main menu **Quit** for desktop builds.
 
 ### Changed

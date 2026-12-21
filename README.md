@@ -4,9 +4,9 @@ Public **latest** demo builds for [Meta Assembled](https://github.com/martijnmic
 
 | | |
 |---|---|
-| **Version** | `0.3.0` |
-| **Built** | 2026-12-18 (UTC) |
-| **Source** | `3af5ab6` on `main` |
+| **Version** | `0.5.0` |
+| **Built** | 2026-12-21 (UTC) |
+| **Source** | `c906d3c` on `main` |
 
 ## Download
 
