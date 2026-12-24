@@ -4,9 +4,9 @@ Public **latest** demo builds for [Meta Assembled](https://github.com/martijnmic
 
 | | |
 |---|---|
-| **Version** | `0.5.0` |
-| **Built** | 2026-12-21 (UTC) |
-| **Source** | `c906d3c` on `main` |
+| **Version** | `0.6.0` |
+| **Built** | 2026-12-24 (UTC) |
+| **Source** | `69d5907` on `main` |
 
 ## Download
 
@@ -26,4 +26,4 @@ See [CHANGELOG.md](./CHANGELOG.md) (synced from the game repo on each publish).
 
 ---
 
-Unsigned local/CI builds: on macOS use right-click → Open the first time; on Windows SmartScreen may warn.
+Public zips are Developer ID signed and notarized on Mac, and Authenticode signed on Windows, when publish signing secrets are set.

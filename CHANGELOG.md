@@ -8,14 +8,90 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)-inspired, versi
 
 ## [Unreleased]
 
+## [0.6.0] — 2026-12-24
+
 ### Added
 
-- Public card pages, with filters and a page for each card.
-- Sideways starfield warp when moving between pages.
+- Retitle the latest devlog around card library revisions.
+- Link the card library revisions post to the homepage download section.
+- Link Steam and itch and use both strategy card game phrases.
+- Put one keyword phrase in each homepage section.
+- Add public card pages with filters and detail specs.
+- Warp sideways when navigating between pages.
+- Add SEO titles and descriptions for promo media.
+- Add Steam store header capsule from Remotion cover.
+- Add Steam store and library graphical assets.
+- Sign and notarize non-Steam Mac and Windows builds.
+- Add online Search, invite codes, and match host.
+- Add Steam event header post artwork.
+- Add Steam event cover artwork.
+- Point local debug at the preview Supabase project.
+- Add a locked-down live game host deploy.
+- Add the Discord invite to the header and footer.
+- Open the three builds from the hero button.
+- Retain online rows and analytics for a year.
+- New effects and cards, plus Pulse type.
+- Keep pack minRulesVersion independent of card names.
+- Compare candidate catalogs to live play vocabulary.
+- Carry minRulesVersion through web card packs.
+- Require a game-update confirmation before publishing new catalog vocabulary.
+- Warn on Review publish until Game has been updated is checked.
+- Show minClientVersion and minRulesVersion on admin revisions.
+- Edit starter decks on a separate admin screen.
+- Collapse pack compatibility to minRulesVersion.
+- Disable online start when live rules need a newer game.
+- Editor catalog boot reads local preview.
+- Show game rules version on the main menu.
+- Store account decks in Postgres.
+- Make Deck Bay online only.
+- Show match stats on the end overlay.
+- Write CHANGELOG.md from commit messages on version bump.
 
 ### Changed
 
-- Homepage copy names the game as a sci-fi strategy card game and a space strategy card game, with Steam and itch links.
+- Recapture promo stills and clips.
+- Update MetaAssembled.Core.dll.
+- Refresh Unity MetaAssembled.Core plugin.
+- Describe live-catalog publish confirmation and rules bump.
+- Add the 0.6.0 player devlog.
+- Shorten the 0.6.0 player devlog.
+- Link new 0.6.0 cards from the player devlog.
+
+### Fixed
+
+- Reserve homepage marquee height so the title does not shift.
+- Rewrite the card library revisions devlog in plain first person.
+- Keep the two strategy card game phrases apart.
+- Show stars, nebula, and motion together on refresh.
+- Skip analytics in debug sessions.
+- Add the missing release notes.
+- Keep the starfield steady after refresh and navigation.
+- Unframe Steam header portraits and use Exo 2 subtitle.
+- Match Steam library hero and logo upload sizes.
+- Keep in-game login to email only.
+- Split in-game sign-in and account screens.
+- Stop invalid Publish builds runs on main pushes.
+- Pad account forms, collect signup name, and finish password reset.
+- Hide the create form after signup until email confirm.
+- Resume Play after menu script edits and clear nullable warnings.
+- Arrange Steam header cards in columns.
+- Stack Steam header cards in offset columns.
+- Space Steam header cards as vertical marquees.
+- Parse live Postgres URLs with reserved password characters.
+- Bind the live host container on all interfaces.
+- Force HTTP/1.1 on the live game host vhost.
+- Return confirm and reset mail links to the game.
+- Remove unused account portrait race buttons.
+- Pad inner panels and collapse match setup.
+- Keep the signed-in session across game restarts.
+- Host keeps the last pack when a newer rules version cannot load.
+- Refresh card library before online search.
+- Refresh menu rules footer after a failed catalog check.
+- Shorten main menu game rules footer copy.
+- Copy only the online invite code.
+- Send admin login and sidebar to revisions.
+- Clear login email and password after sign-in and sign-out.
+- Run macOS sign job on macos-15.
 
 ## [0.5.0] — 2026-12-21
 
